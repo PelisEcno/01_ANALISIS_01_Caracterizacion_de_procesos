@@ -1,0 +1,2 @@
+# 01_ANALISIS_PRIMERO_01_Caracterizacion_de_procesos
+Guía de Refuerzo de varacterización de procesos
